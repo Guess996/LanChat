@@ -26,7 +26,7 @@
 
 ## 下载与安装
 
-请前往右侧 **[Releases](https://github.com/Guess996/LanChat/releases/tag/LanChat])** 页面下载最新版本安装包：
+请前往右侧 **[Releases](https://github.com/Guess996/LanChat/releases/tag/LanChat)** 页面下载最新版本安装包：
 
 | 平台 | 文件名示例 | 安装与使用方式 |
 | :--- | :--- | :--- |
