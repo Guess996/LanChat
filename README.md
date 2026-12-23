@@ -2,8 +2,6 @@
 
 一款轻量、高速的**纯局域网**即时通信与文件/文件夹互传工具，支持 **Windows** 与 **Android** 跨平台直连。无需注册登录、不经过公网服务器，同一 Wi-Fi 或局域网下打开即用。
 
-> **说明**：本仓库仅用于分发个人魔改与优化后的预编译安装包（APK / Windows），不包含源码。
-
 ---
 
 ## 核心特性
@@ -28,7 +26,7 @@
 
 ## 下载与安装
 
-请前往右侧 **[Releases](https://github.com/<你的用户名>/<仓库名>/releases)** 页面下载最新版本安装包：
+请前往右侧 **[Releases]([https://github.com/<你的用户名>/<仓库名>/releases](https://github.com/Guess996/LanChat/releases/tag/LanChat])** 页面下载最新版本安装包：
 
 | 平台 | 文件名示例 | 安装与使用方式 |
 | :--- | :--- | :--- |
@@ -52,13 +50,16 @@
 
 ## 界面预览
 
-<!-- 如需展示效果，直接在 GitHub 网页编辑时把电脑/手机截图拖到这里即可自动生成链接 -->
-*待补充截图*
-<img width="986" height="693" alt="image" src="https://github.com/user-attachments/assets/df3ae982-b095-44d5-8fa6-2717ee80b6f8" />
+
+<img width="982" height="690" alt="image" src="https://github.com/user-attachments/assets/091a9c4b-4e52-4c63-82d2-ebfb4b79ebb9" />
+<img width="980" height="688" alt="image" src="https://github.com/user-attachments/assets/d75e935b-6c2f-43f0-956a-272ed1675cdb" />
+<img width="981" height="689" alt="image" src="https://github.com/user-attachments/assets/067be524-6131-4d5a-b488-8fe749bc58ad" />
+<img width="383" height="690" alt="image" src="https://github.com/user-attachments/assets/471bcfad-547b-4e4e-b109-b282f12766f5" />
+<img width="383" height="689" alt="image" src="https://github.com/user-attachments/assets/e1547964-e1c9-4c0f-9d07-c5c5b86c3688" />
+<img width="380" height="686" alt="image" src="https://github.com/user-attachments/assets/e8679931-3cab-4468-8e5b-d1e91d5d93c4" />
 
 ---
 
 ## 致谢与声明
 
-- 本软件基于开源项目二次修改与优化而来（原项目/原作者：`请在此补充原项目名称与链接`），遵循原项目开源协议。
 - 本发布版本仅用于个人学习与局域网日常传输分享，数据全程在本地局域网内流转，不收集、不上传任何用户隐私数据。
